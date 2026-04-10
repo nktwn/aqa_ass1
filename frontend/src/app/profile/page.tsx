@@ -83,7 +83,7 @@ export default function ProfilePage() {
             await api.put("/user/profile", editForm);
             setProfile((prev) => prev ? { ...prev, ...editForm } : null);
             setEditing(false);
-        } catch (e) {
+        } catch {
             alert("Ошибка при обновлении профиля");
         }
     };

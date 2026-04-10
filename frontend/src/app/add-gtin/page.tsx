@@ -28,7 +28,7 @@ export default function AddByGTINPage() {
             // 🔄 Пример запроса — замени на реальный источник данных по GTIN
             const res = await api.get(`/external/gtin/${gtin}`);
             setProduct(res.data);
-        } catch (e: any) {
+        } catch {
             setError('Товар не найден или ошибка запроса');
         } finally {
             setLoading(false);
@@ -46,7 +46,7 @@ export default function AddByGTINPage() {
                 description: product.description,
             });
             setSuccess(true);
-        } catch (e) {
+        } catch {
             alert('Ошибка при добавлении товара');
         }
     };

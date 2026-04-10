@@ -17,7 +17,7 @@ export default function LoginPage() {
         try {
             await login(form.phone_number, form.password);
             router.push("/");
-        } catch (err) {
+        } catch {
             setError("Неверный номер телефона или пароль");
         }
     };

@@ -136,6 +136,7 @@ export default function OrdersPage() {
     const handleSignature = async (code: string) => {
         if (!signingContract) return;
         try {
+            void code;
             await api.post('/contract/sign', {
                 contract_id: signingContract.id,
                 signature: signingContract.role,

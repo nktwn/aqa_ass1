@@ -123,6 +123,7 @@ export default function OrderDetailPage() {
         if (!signingContract) return;
         setUpdating(true);
         try {
+            void code;
             await api.post("/contract/sign", {
                 contract_id: signingContract.id,
                 signature: signingContract.role,

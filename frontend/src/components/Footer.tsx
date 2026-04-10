@@ -9,7 +9,7 @@ export default function Footer() {
                 <div className="flex-1 space-y-4 text-sm text-[var(--foreground)]">
                     <h3 className="text-xl font-semibold">Zhan.Store</h3>
                     <p>📍 <strong>г. Астана</strong></p>
-                    <p>📦 ООО "Zhan.Store"</p>
+                    <p>📦 ООО &quot;Zhan.Store&quot;</p>
                     <p>Осуществляет деятельность в сфере электронной коммерции и дистрибуции товаров по Республике Казахстан.</p>
                     <p>📞 Телефон: <a href="tel:+77471713773" className="text-[var(--primary)] hover:underline">+7 747 171 3773</a></p>
                 </div>

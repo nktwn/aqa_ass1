@@ -26,7 +26,7 @@ export default function RegisterPage() {
         try {
             await register(form);
             router.push("/");
-        } catch (err) {
+        } catch {
             setError("Ошибка регистрации");
         }
     };
